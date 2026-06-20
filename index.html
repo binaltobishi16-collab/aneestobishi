@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">أنيس طبيشي | مختص نمو واستراتيجيات تسويق بالذكاء الاصطناعي</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="الموقع الشخصي لأنيس طبيشي - مختص تسويق، استراتيجيات نمو، وإدارة حملات إعلانية مدفوعة بالذكاء الاصطناعي. أبني أنظمة نمو تسويقية تحول الميزانيات إلى استثمارات تحقق مبيعات قابلة للقياس لعملائي في اليمن والمملكة العربية السعودية.">
+    <meta name="keywords" content="أنيس طبيشي, Anis Tubaishi, تسويق رقمي, استراتيجي نمو, ذكاء اصطناعي, إعلانات سناب شات, إعلانات ميتا, مبيعات متاجر, زيادة مبيعات, إدارة حملات, سيرة ذاتية أنيس طبيشي">
+    <meta name="author" content="Anis Tubaishi">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://anistubaishi.com/">
+    <meta property="og:title" content="أنيس طبيشي | مختص نمو واستراتيجيات تسويق بالذكاء الاصطناعي">
+    <meta property="og:description" content="أساعد الشركات والعلامات التجارية على تحويل التسويق من تكلفة إلى استثمار يحقق نمواً قابلاً للقياس ومبيعات تتجاوز الملايين.">
+    <meta property="og:image" content="assets/portrait.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="أنيس طبيشي | Anis Tubaishi">
+    <meta property="twitter:description" content="أبني أنظمة نمو تسويقية تحقق عوائد ومبيعات قابلة للقياس. استعرض أعمالي وقصص النجاح.">
+    <meta property="twitter:image" content="assets/portrait.jpg">
+
+    <!-- Google Fonts (Cairo & Tajawal for Arabic, Outfit & Inter for English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+
+    <!-- Custom Premium Cursor -->
+    <div id="custom-cursor" class="custom-cursor"></div>
+    <div id="custom-cursor-glow" class="custom-cursor-glow"></div>
+
+    <!-- Background Dynamic Canvas for AI Connections -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="logo">
+                <span class="logo-text">AT</span>
+                <span class="logo-glow"></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link" id="nav-link-about">
+                    <span class="lang-ar">من أنا</span>
+                    <span class="lang-en">About</span>
+                </a>
+                <a href="#expertise" class="nav-link" id="nav-link-expertise">
+                    <span class="lang-ar">الخبرات</span>
+                    <span class="lang-en">Expertise</span>
+                </a>
+                <a href="#services" class="nav-link" id="nav-link-services">
+                    <span class="lang-ar">الخدمات</span>
+                    <span class="lang-en">Services</span>
+                </a>
+                <a href="#projects" class="nav-link" id="nav-link-projects">
+                    <span class="lang-ar">أعمالي</span>
+                    <span class="lang-en">Projects</span>
+                </a>
+                <a href="#success" class="nav-link" id="nav-link-success">
+                    <span class="lang-ar">قصص النجاح</span>
+                    <span class="lang-en">Success</span>
+                </a>
+                <a href="#testimonials" class="nav-link" id="nav-link-testimonials">
+                    <span class="lang-ar">التوصيات</span>
+                    <span class="lang-en">Reviews</span>
+                </a>
+                <a href="#contact" class="nav-link" id="nav-link-contact">
+                    <span class="lang-ar">تواصل معي</span>
+                    <span class="lang-en">Contact</span>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-toggle-btn" id="lang-toggle" aria-label="Toggle Language">
+                    <span class="lang-ar-label">EN</span>
+                    <span class="lang-en-label">عربي</span>
+                </button>
+                <a href="https://wa.me/967777177884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D9%86%D9%8A%D8%B3%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9" target="_blank" class="nav-cta-btn" id="nav-cta">
+                    <span class="lang-ar">احجز استشارة</span>
+                    <span class="lang-en">Book Strategy</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Dropdown Navigation Menu -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <nav class="mobile-menu-links">
+            <a href="#about" class="mobile-link">
+                <span class="lang-ar">من أنا</span>
+                <span class="lang-en">About</span>
+            </a>
+            <a href="#expertise" class="mobile-link">
+                <span class="lang-ar">الخبرات</span>
+                <span class="lang-en">Expertise</span>
+            </a>
+            <a href="#services" class="mobile-link">
+                <span class="lang-ar">الخدمات</span>
+                <span class="lang-en">Services</span>
+            </a>
+            <a href="#projects" class="mobile-link">
+                <span class="lang-ar">أعمالي</span>
+                <span class="lang-en">Projects</span>
+            </a>
+            <a href="#success" class="mobile-link">
+                <span class="lang-ar">قصص النجاح</span>
+                <span class="lang-en">Success Stories</span>
+            </a>
+            <a href="#testimonials" class="mobile-link">
+                <span class="lang-ar">آراء العملاء</span>
+                <span class="lang-en">Testimonials</span>
+            </a>
+            <a href="#contact" class="mobile-link">
+                <span class="lang-ar">تواصل معي</span>
+                <span class="lang-en">Contact</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <!-- Ambient glows -->
+            <div class="glow-sphere glow-sphere-1"></div>
+            <div class="glow-sphere glow-sphere-2"></div>
+            
+            <div class="section-container hero-grid">
+                
+                <!-- Hero Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="lang-ar">متاح للمشاريع الكبرى 2026</span>
+                        <span class="lang-en">Available for Enterprise Projects 2026</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-sub text-metallic">
+                            <span class="lang-ar">أنا أنيس طبيشي</span>
+                            <span class="lang-en">I am Anis Tubaishi</span>
+                        </span>
+                        <span class="title-main text-gradient-green">
+                            <span class="lang-ar">لا أبيع الإعلانات...</span>
+                            <span class="lang-en">I Don't Sell Ads...</span>
+                        </span>
+                        <span class="title-accent text-metallic">
+                            <span class="lang-ar">أنا أبني أنظمة نمو تحقق نتائج.</span>
+                            <span class="lang-en">I Build Growth Systems that Deliver Results.</span>
+                        </span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        <span class="lang-ar">مختص تسويق حاصل على بكالوريوس تسويق، بخبرة عملية في التسويق الرقمي وإدارة الحملات الإعلانية وصناعة المحتوى واستراتيجيات النمو والذكاء الاصطناعي. أساعد الشركات والعلامات التجارية على تحويل التسويق من تكلفة إلى استثمار يحقق نمواً قابلاً للقياس.</span>
+                        <span class="lang-en">A marketing specialist with a Bachelor’s degree in Marketing, offering hands-on expertise in digital marketing, campaign operations, content engineering, growth models, and AI business systems. I partner with brands to transform marketing from an overhead expense into a high-yield, measurable investment.</span>
+                    </p>
+
+                    <!-- Tags list -->
+                    <div class="hero-tags">
+                        <span class="hero-tag"><i data-lucide="target"></i> Marketing Strategist</span>
+                        <span class="hero-tag"><i data-lucide="trending-up"></i> Growth Specialist</span>
+                        <span class="hero-tag"><i data-lucide="cpu"></i> AI Marketing Consultant</span>
+                    </div>
+                    
+                    <!-- CTA Group -->
+                    <div class="hero-cta-group">
+                        <a href="https://wa.me/967777177884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D9%86%D9%8A%D8%B3%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A8%D9%86%D8%A7%D8%A1%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D9%86%D9%85%D9%88%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A" target="_blank" class="btn btn-primary">
+                            <i data-lucide="phone-call"></i>
+                            <span class="lang-ar">تواصل عبر واتساب</span>
+                            <span class="lang-en">Connect via WhatsApp</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i data-lucide="calendar"></i>
+                            <span class="lang-ar">احجز استشارة</span>
+                            <span class="lang-en">Book Strategy Call</span>
+                        </a>
+                        <a href="assets/Anis_Tubaishi_CV.pdf" download class="btn btn-outline">
+                            <i data-lucide="download"></i>
+                            <span class="lang-ar">تحميل السيرة الذاتية</span>
+                            <span class="lang-en">Download Resume</span>
+                        </a>
+                        <a href="#projects" class="btn btn-glass">
+                            <i data-lucide="briefcase"></i>
+                            <span class="lang-ar">استعرض أعمالي</span>
+                            <span class="lang-en">Explore Portfolio</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Centerpiece Image Container -->
+                <div class="hero-image-wrapper">
+                    <div class="3d-scene-container">
+                        <div class="portrait-card" id="portrait-card">
+                            <div class="card-border"></div>
+                            <div class="portrait-image-container">
+                                <img src="assets/portrait.jpg" alt="Anis Tubaishi - Portrait" class="portrait-img">
+                                <div class="overlay-glass"></div>
+                            </div>
+                            
+                            <!-- Floating interactive 3D Badges -->
+                            <div class="floating-badge badge-top-left" data-speed="1.2">
+                                <i data-lucide="trending-up" class="color-green"></i>
+                                <span>ROAS 7X</span>
+                            </div>
+                            
+                            <div class="floating-badge badge-bottom-right" data-speed="0.8">
+                                <i data-lucide="cpu" class="color-green"></i>
+                                <span>AI Systems</span>
+                            </div>
+                            
+                            <div class="floating-badge badge-middle-left" data-speed="1.5">
+                                <i data-lucide="dollar-sign" class="color-green"></i>
+                                <span>+236M Revenue</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="achievements-section" id="achievements">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">النتائج تتحدث</span>
+                        <span class="lang-en">Results Speak For Themselves</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">أرقام حقيقية وعوائد موثقة تؤكد جودة الاستراتيجيات المحققة للمبيعات والنمو</span>
+                        <span class="lang-en">Real figures and audited metrics proving the effectiveness of marketing investments</span>
+                    </p>
+                </div>
+                
+                <div class="stats-grid">
+                    <!-- Stat Card 1 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="sparkles"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="236000000" data-prefix="+" data-suffix=" ريال">+236,000,000</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">أكثر من 236 مليون ريال مبيعات وإيرادات تم تحقيقها لعملائي.</span>
+                            <span class="lang-en">Over 236 million YER/SAR in sales and revenues generated for clients.</span>
+                        </p>
+                    </div>
+
+                    <!-- Stat Card 2 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="trending-up"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="7" data-prefix="Up to " data-suffix="X">7X</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">ROAS يصل إلى 7X في حملات Snapchat Ads.</span>
+                            <span class="lang-en">Return on Ad Spend (ROAS) reaching up to 7X on Snapchat Ads.</span>
+                        </p>
+                    </div>
+
+                    <!-- Stat Card 3 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="1780000" data-prefix="" data-suffix=" YER">1,780,000 YER</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">1,780,000 ريال يمني إيرادات حققتها إحدى الحملات خلال أقل من شهر.</span>
+                            <span class="lang-en">YER 1,780,000 in revenues achieved for a single campaign in under a month.</span>
+                        </p>
+                    </div>
+
+                    <!-- Stat Card 4 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="shopping-bag"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="530000" data-prefix="" data-suffix=" SAR">530,000 SAR</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">530,000 ريال سعودي مبيعات لمتجر إلكتروني خلال ربع سنوي واحد.</span>
+                            <span class="lang-en">SAR 530,000 in sales achieved for an e-commerce store in a single quarter.</span>
+                        </p>
+                    </div>
+
+                    <!-- Stat Card 5 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="rocket"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="365" data-prefix="+" data-suffix="%">+365%</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">365% نمو في تحقيق الأهداف البيعية لعملائي.</span>
+                            <span class="lang-en">365% growth rate in meeting and exceeding sales quotas.</span>
+                        </p>
+                    </div>
+
+                    <!-- Stat Card 6 -->
+                    <div class="stat-card glass-panel" data-tilt>
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="3" data-prefix="+" data-suffix=" سنوات">+3 Years</span>
+                        </div>
+                        <p class="stat-desc">
+                            <span class="lang-ar">خبرة عملية مركزة في الأسواق وإدارة الحملات والتسويق النموذجي.</span>
+                            <span class="lang-en">3+ years of rigorous experience in digital campaigns and growth hacking.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <div class="section-container about-grid">
+                <!-- About Visual Grid -->
+                <div class="about-visuals">
+                    <div class="visual-card main-visual glass-panel">
+                        <div class="glow-overlay"></div>
+                        <i data-lucide="crown" class="visual-icon"></i>
+                        <h3 class="visual-title">
+                            <span class="lang-ar">منهجية القيادة والنمو</span>
+                            <span class="lang-en">Leadership & Growth DNA</span>
+                        </h3>
+                        <p class="visual-text">
+                            <span class="lang-ar">التسويق ليس مجرد ميزانيات تنفق، بل استراتيجيات مصممة بدقة لتحقيق عوائد ملموسة ومستدامة.</span>
+                            <span class="lang-en">Marketing is not about spending budgets; it is about engineering tailored mechanisms that drive profit.</span>
+                        </p>
+                    </div>
+                    <div class="visual-card secondary-visual glass-panel">
+                        <i data-lucide="activity" class="visual-icon text-green"></i>
+                        <span class="visual-stat">365%+</span>
+                        <span class="visual-stat-label">
+                            <span class="lang-ar">متوسط معدل النمو</span>
+                            <span class="lang-en">Average Growth Rate</span>
+                        </span>
+                    </div>
+                    <div class="visual-card tertiary-visual glass-panel">
+                        <i data-lucide="cpu" class="visual-icon text-silver"></i>
+                        <span class="visual-stat">100%</span>
+                        <span class="visual-stat-label">
+                            <span class="lang-ar">دمج تقنيات الذكاء الاصطناعي</span>
+                            <span class="lang-en">AI Systems Integration</span>
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- About Narrative Content -->
+                <div class="about-content">
+                    <div class="about-tag">
+                        <i data-lucide="user"></i>
+                        <span class="lang-ar">من أنا؟</span>
+                        <span class="lang-en">Who Am I?</span>
+                    </div>
+                    
+                    <h2 class="about-heading text-gradient-green">
+                        <span class="lang-ar">لست مجرد مسوق...</span>
+                        <span class="lang-en">I'm Not Just Another Marketer...</span>
+                    </h2>
+                    
+                    <div class="about-body">
+                        <p class="paragraphhighlight">
+                            <span class="lang-ar">أنا شخص شغوف بالتسويق، ومهووس بفهم سلوك المستهلك، وصناعة العلامات التجارية، وتحويل الأفكار إلى مشاريع تحقق نمواً حقيقياً.</span>
+                            <span class="lang-en">I am a marketing strategist obsessed with consumer psychology, brand engineering, and translating raw concepts into systems that fuel tangible business scaling.</span>
+                        </p>
+                        
+                        <p>
+                            <span class="lang-ar">منذ بداية رحلتي المهنية لم أتعامل مع التسويق على أنه وظيفة فقط، بل اعتبرته علماً وفناً وشغفاً يومياً أعيش تفاصيله في كل حملة وكل مشروع وكل قصة نجاح. أؤمن أن التسويق الحقيقي لا يقاس بعدد الإعلانات أو حجم الميزانية، بل بحجم التأثير الذي يصنعه والنتائج التي يحققها.</span>
+                            <span class="lang-en">Since the beginning of my professional career, I have never viewed marketing as merely a job. It is a science, an art, and a daily obsession that I live in every ad campaign, every client project, and every scaling milestone. True marketing is not measured by resources burned, but by the bottom-line results achieved.</span>
+                        </p>
+                        
+                        <p>
+                            <span class="lang-ar">عملت مع مشاريع متنوعة في اليمن والمملكة العربية السعودية، وساعدت علامات تجارية على تحقيق نمو فعلي في الإيرادات والمبيعات وبناء حضور رقمي أقوى وأكثر تأثيراً. أنا لا أبحث عن إطلاق حملة جديدة فقط... بل أبحث عن بناء منظومة نمو متكاملة تجعل العلامة التجارية أكثر حضوراً وربحية واستدامة.</span>
+                            <span class="lang-en">Having partnered with diverse enterprises in Yemen and Saudi Arabia, I have steered brands toward real growth, scaling margins, and cultivating market authority. I don't just launch campaigns; I engineer growth machines that yield long-term profitability and sustainable brand leverage.</span>
+                        </p>
+                        
+                        <blockquote class="about-quote">
+                            <span class="lang-ar">"إذا كنت تبحث عن شخص ينفذ المهام فقط فهناك الكثير... أما إذا كنت تبحث عن شخص يفكر ويحلل ويبتكر ويقود النمو التسويقي برؤية استراتيجية واضحة... فأهلاً بك."</span>
+                            <span class="lang-en">"If you're seeking a task executor, they are easy to find. But if you want a strategic partner who analyzes, innovates, and engineers growth with absolute clarity... then welcome."</span>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise (3D Skills Grid/Sphere wrapper) -->
+        <section class="expertise-section" id="expertise">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">مجالات الخبرة</span>
+                        <span class="lang-en">Areas of Expertise</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">استراتيجيات وحلول متطورة متكاملة لدورة حياة العميل ونمو الأعمال بالذكاء الاصطناعي</span>
+                        <span class="lang-en">Advanced integrated solutions spanning customer acquisition, retention, and AI systems engineering</span>
+                    </p>
+                </div>
+                
+                <div class="expertise-grid">
+                    
+                    <!-- 3D Skill Tag Cloud Canvas Container -->
+                    <div class="skills-canvas-wrapper glass-panel">
+                        <div class="canvas-header">
+                            <div class="circle-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="canvas-title">
+                                <span class="lang-ar">محرك المهارات ثلاثي الأبعاد</span>
+                                <span class="lang-en">3D Skills Visualizer Engine</span>
+                            </span>
+                        </div>
+                        <div class="canvas-container">
+                            <canvas id="skills-canvas"></canvas>
+                        </div>
+                        <div class="canvas-instruction">
+                            <i data-lucide="move"></i>
+                            <span class="lang-ar">اسحب لتدوير سحابة المهارات التفاعلية</span>
+                            <span class="lang-en">Drag to rotate the interactive skills sphere</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Structured Skills Directory -->
+                    <div class="skills-directory">
+                        
+                        <!-- Skill Category 1 -->
+                        <div class="skill-category-card glass-panel">
+                            <div class="cat-header">
+                                <i data-lucide="layers" class="text-green"></i>
+                                <h3>
+                                    <span class="lang-ar">التسويق الاستراتيجي والنمو</span>
+                                    <span class="lang-en">Strategic Marketing & Growth</span>
+                                </h3>
+                            </div>
+                            <div class="skills-tags-list">
+                                <span class="skill-tag">Marketing Strategy</span>
+                                <span class="skill-tag">Growth Marketing</span>
+                                <span class="skill-tag">Performance Marketing</span>
+                                <span class="skill-tag">Brand Building</span>
+                                <span class="skill-tag">Personal Branding</span>
+                                <span class="skill-tag">Business Development</span>
+                            </div>
+                        </div>
+
+                        <!-- Skill Category 2 -->
+                        <div class="skill-category-card glass-panel">
+                            <div class="cat-header">
+                                <i data-lucide="megaphone" class="text-green"></i>
+                                <h3>
+                                    <span class="lang-ar">الحملات الإعلانية والأداء</span>
+                                    <span class="lang-en">Paid Campaigns & Performance</span>
+                                </h3>
+                            </div>
+                            <div class="skills-tags-list">
+                                <span class="skill-tag">Meta Ads</span>
+                                <span class="skill-tag">Facebook Ads</span>
+                                <span class="skill-tag">Instagram Ads</span>
+                                <span class="skill-tag">Snapchat Ads</span>
+                                <span class="skill-tag">Lead Generation</span>
+                                <span class="skill-tag">Conversion Optimization</span>
+                            </div>
+                        </div>
+
+                        <!-- Skill Category 3 -->
+                        <div class="skill-category-card glass-panel">
+                            <div class="cat-header">
+                                <i data-lucide="cpu" class="text-green"></i>
+                                <h3>
+                                    <span class="lang-ar">ذكاء اصطناعي وأتمتة الأعمال</span>
+                                    <span class="lang-en">AI & Business Automation</span>
+                                </h3>
+                            </div>
+                            <div class="skills-tags-list">
+                                <span class="skill-tag">AI Marketing</span>
+                                <span class="skill-tag">Prompt Engineering</span>
+                                <span class="skill-tag">AI Content Creation</span>
+                                <span class="skill-tag">Marketing Automation</span>
+                                <span class="skill-tag">Sales Funnels</span>
+                                <span class="skill-tag">Landing Pages</span>
+                            </div>
+                        </div>
+
+                        <!-- Skill Category 4 -->
+                        <div class="skill-category-card glass-panel">
+                            <div class="cat-header">
+                                <i data-lucide="palette" class="text-green"></i>
+                                <h3>
+                                    <span class="lang-ar">التوجيه الإبداعي والتحليلات</span>
+                                    <span class="lang-en">Creative Direction & Analytics</span>
+                                </h3>
+                            </div>
+                            <div class="skills-tags-list">
+                                <span class="skill-tag">Marketing Analytics</span>
+                                <span class="skill-tag">Customer Journey Mapping</span>
+                                <span class="skill-tag">Content Marketing</span>
+                                <span class="skill-tag">Creative Direction</span>
+                                <span class="skill-tag">Graphic Design & Video Editing</span>
+                                <span class="skill-tag">Website Creation & Vibe Coding</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">الخدمات الاحترافية</span>
+                        <span class="lang-en">Professional Services</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">حلول تسويقية متكاملة مصممة لنقل علامتك التجارية ومبيعاتك إلى مستويات جديدة</span>
+                        <span class="lang-en">End-to-end tactical services engineered to scale sales and solidify market authority</span>
+                    </p>
+                </div>
+                
+                <div class="services-grid">
+                    
+                    <!-- Service Card 1 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="megaphone" class="card-icon text-green"></i>
+                            <span class="service-number">01</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">إدارة الحملات الإعلانية</span>
+                            <span class="lang-en">Paid Campaign Operations</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">إطلاق وإدارة حملات إعلانية مدفوعة ومكثفة تركز على الأداء المالي المباشر وتحقيق المبيعات والعملاء المحتملين.</span>
+                            <span class="lang-en">Launch and optimize performance-driven ad campaigns focusing on immediate financial returns, lead generation, and conversions.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> Meta Ads (FB & IG)</li>
+                            <li><i data-lucide="check"></i> Snapchat Ads</li>
+                            <li><i data-lucide="check"></i> Lead Gen & Sales Campaigns</li>
+                            <li><i data-lucide="check"></i> Retargeting & LTV Optimization</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="bar-chart-3" class="card-icon text-green"></i>
+                            <span class="service-number">02</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">الاستراتيجيات التسويقية</span>
+                            <span class="lang-en">Growth & Brand Strategies</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">بناء وتصميم الخطط التسويقية المتكاملة للعلامات التجارية بناء على دراسة السوق وسلوك المستهلك الفعلي.</span>
+                            <span class="lang-en">Architect robust strategic roadmaps derived from consumer psychology, target intelligence, and core market profiling.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> Competitor & Market Research</li>
+                            <li><i data-lucide="check"></i> Customer Journey Mapping</li>
+                            <li><i data-lucide="check"></i> Performance Marketing Funnels</li>
+                            <li><i data-lucide="check"></i> Comprehensive Growth Plans</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="cpu" class="card-icon text-green"></i>
+                            <span class="service-number">03</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">الذكاء الاصطناعي للأعمال</span>
+                            <span class="lang-en">AI & Marketing Systems</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">دمج أدوات الذكاء الاصطناعي التوليدي في عمليات التسويق وصناعة المحتوى لرفع الكفاءة التشغيلية لأكثر من 5 أضعاف.</span>
+                            <span class="lang-en">Integrate generative AI technology into content workflows, reducing overheads while increasing creation velocity and targeting.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> Customized AI Content Workflows</li>
+                            <li><i data-lucide="check"></i> Marketing Automation Pipelines</li>
+                            <li><i data-lucide="check"></i> Advanced Prompt Engineering</li>
+                            <li><i data-lucide="check"></i> Operational AI Training</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 4 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="layout" class="card-icon text-green"></i>
+                            <span class="service-number">04</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">تصميم صفحات الهبوط</span>
+                            <span class="lang-en">Landing Pages & CRO</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">بناء وتطوير صفحات هبوط وقنوات بيع سريعة ومقنعة للغاية تضمن مضاعفة معدل تحويل الإعلانات إلى عمليات شراء فعلية.</span>
+                            <span class="lang-en">Develop fast-loading, highly persuasive sales funnels and destination landing pages focused strictly on Conversion Rate Optimization.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> High-converting Landing Pages</li>
+                            <li><i data-lucide="check"></i> Sales Funnel Optimization</li>
+                            <li><i data-lucide="check"></i> User Experience (UX) Writing</li>
+                            <li><i data-lucide="check"></i> A/B Testing & Tracking</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 5 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="video" class="card-icon text-green"></i>
+                            <span class="service-number">05</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">صناعة المحتوى الإبداعي</span>
+                            <span class="lang-en">Content Engineering & Reels</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">إنتاج وتوجيه محتوى إبداعي تفاعلي (مقاطع قصيرة، بوستات تفاعلية) بهدف تعزيز التفاعل وبناء براند قوي.</span>
+                            <span class="lang-en">Produce high-impact short-form videos (Reels, TikToks, Shorts) designed specifically to trigger shares, saves, and conversions.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> Scriptwriting & Hook Design</li>
+                            <li><i data-lucide="check"></i> Short-form Video Production</li>
+                            <li><i data-lucide="check"></i> Branding & Social Calendar</li>
+                            <li><i data-lucide="check"></i> Viral Loop Strategies</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 6 -->
+                    <div class="service-card glass-panel" data-tilt>
+                        <div class="card-icon-header">
+                            <i data-lucide="palette" class="card-icon text-green"></i>
+                            <span class="service-number">06</span>
+                        </div>
+                        <h3>
+                            <span class="lang-ar">الهوية واستراتيجية العلامة</span>
+                            <span class="lang-en">Brand Identity & Positioning</span>
+                        </h3>
+                        <p class="service-desc">
+                            <span class="lang-ar">صياغة الهوية التسويقية وتحديد تموضع علامتك التجارية لتتميز عن المنافسين وتجذب عملاء مستعدين للشراء.</span>
+                            <span class="lang-en">Formulate market positioning maps that clearly differentiate your brand, targeting premium client demographics effectively.</span>
+                        </p>
+                        <ul class="service-features-list">
+                            <li><i data-lucide="check"></i> Brand Strategy Development</li>
+                            <li><i data-lucide="check"></i> Market Differentiation Map</li>
+                            <li><i data-lucide="check"></i> Pitch Book & Tone Guidelines</li>
+                            <li><i data-lucide="check"></i> Authority Building Loops</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries Worked With -->
+        <section class="industries-section" id="industries">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h3 class="industries-title">
+                        <span class="lang-ar">قطاعات وأسواق قمت بخدمتها</span>
+                        <span class="lang-en">Industries Partnered With</span>
+                    </h3>
+                </div>
+            </div>
+            
+            <!-- Infinite Marquee Slider -->
+            <div class="marquee-container">
+                <div class="marquee-track" id="marquee-track">
+                    <!-- Javascript will populate these with items to guarantee exact duplicates for continuous looping -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects / Luxury Case Studies -->
+        <section class="projects-section" id="projects">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">دراسات حالة ومشاريع مميزة</span>
+                        <span class="lang-en">Premium Case Studies</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">أمثلة واقعية على حملات إعلانية وتصميم استراتيجيات أدت إلى أرقام نمو ومبيعات استثنائية لعملائنا</span>
+                        <span class="lang-en">Verifiable breakdowns of advertising campaigns and brand scale operations with high ROAS</span>
+                    </p>
+                </div>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: Marina -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="shopping-bag" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">Campaign Result</span>
+                                <span class="project-tag">Yemen</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">مارينا</span>
+                                <span class="lang-en">Marina Brand</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">إحدى الحملات الإعلانية حققت أكثر من 1,780,000 ريال يمني خلال أقل من شهر من إطلاق الحملة.</span>
+                                <span class="lang-en">An optimized target campaign that generated over YER 1,780,000 in revenues in less than 30 days from launch.</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">+1,780,000 YER</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">إيرادات خلال أقل من شهر</span>
+                                    <span class="lang-en">Revenue in under 30 days</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Saudi E-Commerce Store -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="shopping-cart" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">E-Commerce</span>
+                                <span class="project-tag">Saudi Arabia</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">متجر إلكتروني سعودي (بلاتين)</span>
+                                <span class="lang-en">Saudi E-Commerce Store</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">تحقيق أكثر من 530,000 ريال سعودي مبيعات خلال ربع سنوي واحد وتحقيق نمو تجاوز 120% في أداء المتجر.</span>
+                                <span class="lang-en">Scaled an active Saudi digital boutique, securing over SAR 530,000 in sales in 1 quarter (120%+ growth).</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">+530,000 SAR</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">مبيعات ربع سنوية</span>
+                                    <span class="lang-en">Quarterly Sales Metrics</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Al-Yamamah Pharmacy -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="pill" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">Healthcare Sector</span>
+                                <span class="project-tag">Yemen</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">صيدلية اليمامة</span>
+                                <span class="lang-en">Al-Yamamah Pharmacy</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">تحسين الأداء التسويقي وزيادة المبيعات للمنتجات الأصلية عبر إدارة المحتوى والحملات الإعلانية المركزة.</span>
+                                <span class="lang-en">Enhanced marketing reach and targeted campaigns for authentic pharmaceutical lines, increasing offline conversions.</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">Performance Scale</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">زيادة مبيعات المنتجات الأصلية</span>
+                                    <span class="lang-en">Authentic product lines sales growth</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Saudi Restaurants -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="utensils" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">Food & Beverage</span>
+                                <span class="project-tag">Saudi Arabia</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">مطاعم في المملكة العربية السعودية</span>
+                                <span class="lang-en">Saudi F&B Outlets</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">إدارة التسويق الرقمي وصناعة المحتوى وتحسين الوصول للعملاء وتحقيق نتائج أفضل في المبيعات وتفاعل الفروع.</span>
+                                <span class="lang-en">Steered digital presence and localized content targeting for dining franchises, boosting customer footfall and branch revenues.</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">Viral Reach</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">تحسين الوصول وزيادة التفاعل</span>
+                                    <span class="lang-en">Optimized footfall & local reach</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Al-Maladh International -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="truck" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">Logistics Sector</span>
+                                <span class="project-tag">International</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">شركة الملاذ الدولي</span>
+                                <span class="lang-en">Al-Maladh International</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">المساهمة في تعزيز الحضور التسويقي للشركة في القطاع اللوجستي وفتح قنوات تواصل رقمية لجذب عقود الأعمال.</span>
+                                <span class="lang-en">Engineered corporate digital footprint for global supply chain services, boosting inbound B2B contract queries.</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">B2B Branding</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">تعزيز الحضور والتموضع الرقمي</span>
+                                    <span class="lang-en">Supply chain brand positioning</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Champions Fields -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="project-icon-header">
+                            <i data-lucide="trophy" class="project-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-tag">Sports & Leisure</span>
+                                <span class="project-tag">Yemen</span>
+                            </div>
+                            <h3>
+                                <span class="lang-ar">ملاعب الأبطال</span>
+                                <span class="lang-en">Champions Sports Fields</span>
+                            </h3>
+                            <p class="project-text">
+                                <span class="lang-ar">بناء الهوية التسويقية بالكامل وإدارة المحتوى والتواجد الرقمي وجدولة الحجوزات عبر قنوات السوشيال ميديا.</span>
+                                <span class="lang-en">Formulated full local brand launch assets and handled online booking funnels for sports facilities.</span>
+                            </p>
+                            <div class="project-result-highlight">
+                                <span class="result-number">+120% Bookings</span>
+                                <span class="result-label">
+                                    <span class="lang-ar">نمو في تحقيق الحجوزات</span>
+                                    <span class="lang-en">Booking growth index</span>
+                                </span>
+                            </div>
+                            <div class="project-action">
+                                <a href="#" target="_blank" class="btn btn-secondary btn-full project-link">
+                                    <span class="lang-ar">نظرة حية</span>
+                                    <span class="lang-en">Live View</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section class="success-section" id="success">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">قصص نجاح ملهمة</span>
+                        <span class="lang-en">Scale Stories</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">من التحديات الصعبة إلى أرقام نمو حقيقية ومستدامة غيرت مسار المشاريع</span>
+                        <span class="lang-en">Detailed journeys from operational deficits to high-velocity market growth</span>
+                    </p>
+                </div>
+                
+                <div class="stories-timeline">
+                    
+                    <!-- Story 1 -->
+                    <div class="story-item glass-panel">
+                        <div class="story-badge">01</div>
+                        <div class="story-inner-grid">
+                            <div class="story-text-content">
+                                <h3>
+                                    <span class="lang-ar">من ضعف المبيعات إلى أكثر من 530,000 ريال سعودي</span>
+                                    <span class="lang-en">From Stagnant Returns to SAR 530,000</span>
+                                </h3>
+                                <p class="story-problem">
+                                    <i data-lucide="alert-circle" class="text-red"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">التحدي:</span>
+                                        <span class="lang-en">Challenge:</span>
+                                    </strong>
+                                    <span class="lang-ar">كان المتجر الإلكتروني يعاني من ضعف النتائج الإعلانية، وارتفاع كلفة الشراء، وعدم استقرار المبيعات الأسبوعية.</span>
+                                    <span class="lang-en">Store was facing low conversions, extremely high CAC (Customer Acquisition Cost), and volatile sales.</span>
+                                    </span>
+                                </p>
+                                <p class="story-solution">
+                                    <i data-lucide="check-circle-2" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">الحل:</span>
+                                        <span class="lang-en">Solution:</span>
+                                    </strong>
+                                    <span class="lang-ar">إعادة هيكلة صفحات الهبوط وقنوات الدفع لزيادة معدل التحويل، وإعادة بناء استهداف الجماهير، وتصميم عروض تسويقية جاذبة وحملات مخصصة.</span>
+                                    <span class="lang-en">Re-architected the checkout funnel, initiated micro-copy edits for CRO, deployed broad lookalike audiences, and custom offers.</span>
+                                    </span>
+                                </p>
+                                <p class="story-result">
+                                    <i data-lucide="trending-up" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">النتيجة:</span>
+                                        <span class="lang-en">Result:</span>
+                                    </strong>
+                                    <span class="lang-ar">تحقيق مبيعات بلغت 530,000 ريال سعودي خلال ربع سنوي واحد فقط بنسبة نمو تجاوزت 120%.</span>
+                                    <span class="lang-en">Generated SAR 530,000 in sales within a single quarter, recording a sustained 120% growth index.</span>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="story-metric-side">
+                                <span class="story-big-number">+530K SAR</span>
+                                <span class="story-metric-label">
+                                    <span class="lang-ar">إيرادات المتجر ربع السنوية</span>
+                                    <span class="lang-en">Total Quarterly Revenue</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Story 2 -->
+                    <div class="story-item glass-panel">
+                        <div class="story-badge">02</div>
+                        <div class="story-inner-grid">
+                            <div class="story-text-content">
+                                <h3>
+                                    <span class="lang-ar">1,780,000 ريال خلال أقل من شهر</span>
+                                    <span class="lang-en">YER 1,780,000 in Under 30 Days</span>
+                                </h3>
+                                <p class="story-problem">
+                                    <i data-lucide="alert-circle" class="text-red"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">التحدي:</span>
+                                        <span class="lang-en">Challenge:</span>
+                                    </strong>
+                                    <span class="lang-ar">البحث عن نمو سريع ومبيعات قياسية فورية للموسم دون إهدار للميزانيات في مرحلة التجربة.</span>
+                                    <span class="lang-en">Brand demanded immediate, high-velocity scaling for seasonal products without exhausting budgets during testing phases.</span>
+                                    </span>
+                                </p>
+                                <p class="story-solution">
+                                    <i data-lucide="check-circle-2" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">الحل:</span>
+                                        <span class="lang-en">Solution:</span>
+                                    </strong>
+                                    <span class="lang-ar">بناء استراتيجية إعلانية متكاملة فورية، وتحسين محتوى الإعلان وتركيز الاستهداف على فئات ذات اهتمام وقوة شرائية عالية جداً.</span>
+                                    <span class="lang-en">Designed a targeted multi-tier campaign structure, focusing strictly on high-intent buyer profiles and strong creative hooks.</span>
+                                    </span>
+                                </p>
+                                <p class="story-result">
+                                    <i data-lucide="trending-up" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">النتيجة:</span>
+                                        <span class="lang-en">Result:</span>
+                                    </strong>
+                                    <span class="lang-ar">مبيعات قياسية بلغت أكثر من 1,780,000 ريال يمني خلال أقل من شهر واحد من تاريخ انطلاق الإعلان.</span>
+                                    <span class="lang-en">Generated YER 1,780,000 in revenue in less than 30 days from launch.</span>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="story-metric-side">
+                                <span class="story-big-number">+1.78M YER</span>
+                                <span class="story-metric-label">
+                                    <span class="lang-ar">إجمالي المبيعات خلال شهر</span>
+                                    <span class="lang-en">Total Sales in 30 Days</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Story 3 -->
+                    <div class="story-item glass-panel">
+                        <div class="story-badge">03</div>
+                        <div class="story-inner-grid">
+                            <div class="story-text-content">
+                                <h3>
+                                    <span class="lang-ar">زيادة الثقة قبل زيادة المبيعات في القطاع الصحي</span>
+                                    <span class="lang-en">Trust Building Before Sales in Healthcare</span>
+                                </h3>
+                                <p class="story-problem">
+                                    <i data-lucide="alert-circle" class="text-red"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">التحدي:</span>
+                                        <span class="lang-en">Challenge:</span>
+                                    </strong>
+                                    <span class="lang-ar">صعوبة تسويق الخدمات والمنتجات الطبية مباشرة بسبب حساسية القطاع وضعف ثقة الجمهور في الإعلانات المباشرة.</span>
+                                    <span class="lang-en">Medical products and clinical consultations suffer from low direct ad response due to regulatory constraints and audience skepticism.</span>
+                                    </span>
+                                </p>
+                                <p class="story-solution">
+                                    <i data-lucide="check-circle-2" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">الحل:</span>
+                                        <span class="lang-en">Solution:</span>
+                                    </strong>
+                                    <span class="lang-ar">التركيز على بناء الثقة والمصداقية والوعي الطبي أولاً عبر صناعة محتوى علمي مبسط وحملات توعوية مدروسة، يليها ترويج العروض.</span>
+                                    <span class="lang-en">Shifted marketing focus from direct-sales to high-value medical authority content and education campaigns, followed by localized offers.</span>
+                                    </span>
+                                </p>
+                                <p class="story-result">
+                                    <i data-lucide="trending-up" class="text-green"></i>
+                                    <span><strong>
+                                        <span class="lang-ar">النتيجة:</span>
+                                        <span class="lang-en">Result:</span>
+                                    </strong>
+                                    <span class="lang-ar">تعزيز كبير للحضور الرقمي للجهة الطبية وبناء ثقة قوية جداً انعكست مباشرة في تحسين المبيعات وزيادة الحجوزات بنسب مرتفعة.</span>
+                                    <span class="lang-en">Elevated digital authority, built strong patient trust, and recorded an influx of booking requests and products sales.</span>
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="story-metric-side">
+                                <span class="story-big-number">Authority First</span>
+                                <span class="story-metric-label">
+                                    <span class="lang-ar">التأثير وبناء الثقة الرقمية</span>
+                                    <span class="lang-en">Digital Influence & Reputation</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Work With Me -->
+        <section class="why-me-section" id="why-me">
+            <div class="section-container why-me-grid">
+                
+                <div class="why-me-content">
+                    <div class="why-tag">
+                        <i data-lucide="help-circle"></i>
+                        <span class="lang-ar">لماذا العمل معي؟</span>
+                        <span class="lang-en">Why Work With Me?</span>
+                    </div>
+                    
+                    <h2 class="why-heading text-gradient-green">
+                        <span class="lang-ar">لست مجرد شريك إعلاني... أنا شريك لنمو أعمالك</span>
+                        <span class="lang-en">I Don't Just Spend Ad Budget... I Scale Businesses</span>
+                    </h2>
+                    
+                    <p class="why-text">
+                        <span class="lang-ar">لأنني لا أقدم خدمات تسويقية تقليدية. أنا أعمل على بناء منظومات نمو حقيقية ومتكاملة تناسب طبيعة جمهورك وأهداف مشروعك.</span>
+                        <span class="lang-en">Because I bypass standard agency cookie-cutter templates. I design holistic, integrated growth systems customized for your industry, market dynamics, and operations.</span>
+                    </p>
+                    
+                    <div class="why-features">
+                        <!-- Feature 1 -->
+                        <div class="why-feature-item">
+                            <div class="feature-icon"><i data-lucide="bar-chart-4"></i></div>
+                            <div class="feature-text">
+                                <h4>
+                                    <span class="lang-ar">التركيز على العائد المالي الفعلي (ROI)</span>
+                                    <span class="lang-en">ROAS & ROI Centered</span>
+                                </h4>
+                                <p>
+                                    <span class="lang-ar">هدفي ليس مجرد حصد المشاهدات أو التفاعل الوهمي؛ بل زيادة المبيعات، نمو الإيرادات، وتخفيض كلفة الاستحواذ للعميل.</span>
+                                    <span class="lang-en">I focus on bottom-line profits, average order value, and LTV. Vanity metrics (likes, views) do not pay bills.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="why-feature-item">
+                            <div class="feature-icon"><i data-lucide="cpu"></i></div>
+                            <div class="feature-text">
+                                <h4>
+                                    <span class="lang-ar">دمج الذكاء الاصطناعي والأتمتة</span>
+                                    <span class="lang-en">AI Workflows & Automation</span>
+                                </h4>
+                                <p>
+                                    <span class="lang-ar">أجمع بين استراتيجيات التسويق التقليدية وأحدث تقنيات الذكاء الاصطناعي وأدوات الأتمتة لزيادة سرعة وجودة المخرجات التسويقية.</span>
+                                    <span class="lang-en">Deploying custom prompts and neural language models to automate complex customer funnels, landing page copies, and assets.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="why-feature-item">
+                            <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="feature-text">
+                                <h4>
+                                    <span class="lang-ar">منهجية تحليلية متكاملة</span>
+                                    <span class="lang-en">Deep Analytics & Consumer Psychology</span>
+                                </h4>
+                                <p>
+                                    <span class="lang-ar">الجمع بين الإبداع البصري وصناعة المحتوى، مع تحليل الأرقام والبيانات لفهم رحلة المشتري وتوجيهه للشراء بسلاسة.</span>
+                                    <span class="lang-en">Merging data with design. I study campaign metrics daily to detect drop-offs and maximize overall user-journey efficiencies.</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-me-visual glass-panel">
+                    <div class="neon-line"></div>
+                    <div class="tech-grid">
+                        <div class="grid-item">
+                            <i data-lucide="git-branch"></i>
+                            <span>Funnels</span>
+                        </div>
+                        <div class="grid-item highlight">
+                            <i data-lucide="cpu"></i>
+                            <span>AI Engine</span>
+                        </div>
+                        <div class="grid-item">
+                            <i data-lucide="bar-chart-2"></i>
+                            <span>Data Analytics</span>
+                        </div>
+                        <div class="grid-item">
+                            <i data-lucide="users"></i>
+                            <span>Psychology</span>
+                        </div>
+                    </div>
+                    <div class="tech-glow"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">توصيات وآراء شركاء النجاح</span>
+                        <span class="lang-en">Client Testimonials</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">ماذا يقول أصحاب المشاريع والمدراء التنفيذيون عن تجربة العمل وتطوير الاستراتيجيات معي</span>
+                        <span class="lang-en">Endorsements from corporate founders, marketing directors, and business partners</span>
+                    </p>
+                </div>
+                
+                <div class="testimonials-carousel-wrapper">
+                    <!-- Carousel Track -->
+                    <div class="testimonials-track" id="testimonials-track">
+                        
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                <span class="lang-ar">"كان متجرنا يعاني من تذبذب المبيعات وعدم استقرار الحملات الإعلانية على سناب شات. بعد العمل مع أنيس وإعادة صياغة استراتيجية صفحات الهبوط واستهداف الجماهير، حققنا مبيعات غير مسبوقة تجاوزت 530 ألف ريال في ربع واحد. أنيس ليس مجرد مسوق إعلانات، بل شريك استراتيجي يحلل الأرقام بدقة بالغة."</span>
+                                <span class="lang-en">"Our store was suffering from unstable sales and poor Snapchat ad performance. Working with Anis changed everything. He rebuilt our landing pages and targeted campaigns, achieving over 530,000 SAR in sales in a single quarter. He is a data-driven growth strategist."</span>
+                            </p>
+                            <div class="client-profile">
+                                <div class="client-avatar-placeholder">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">
+                                        <span class="lang-ar">م. محمد الرويلي</span>
+                                        <span class="lang-en">M. Al-Rowaily</span>
+                                    </h4>
+                                    <span class="client-meta">
+                                        <span class="lang-ar">مؤسس متجر إلكتروني — الرياض</span>
+                                        <span class="lang-en">Founder, E-Commerce Store - Riyadh</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                <span class="lang-ar">"حققنا نتائج ممتازة في حملتنا الإعلانية الأخيرة حيث بلغت الإيرادات 1,780,000 ريال يمني خلال أقل من شهر واحد فقط. التزام أنيس بتحسين التفاصيل وإخراج المحتوى بطريقة احترافية كان العامل الأساسي وراء هذا النجاح الاستثنائي. نوصي بشدة بالعمل معه."</span>
+                                <span class="lang-en">"We achieved outstanding campaign results, bringing in over 1,780,000 YER in less than a month. Anis's dedication to optimizing creative assets and precision targeting was the primary factor behind this success. We highly recommend his consultancy."</span>
+                            </p>
+                            <div class="client-profile">
+                                <div class="client-avatar-placeholder">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">
+                                        <span class="lang-ar">أ. أنور المقطري</span>
+                                        <span class="lang-en">A. Al-Maqtari</span>
+                                    </h4>
+                                    <span class="client-meta">
+                                        <span class="lang-ar">مدير تسويق، مارينا — اليمن</span>
+                                        <span class="lang-en">Marketing Director, Marina - Yemen</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="review-text">
+                                <span class="lang-ar">"تسويق الخدمات الطبية يحتاج إلى دقة شديدة لبناء الثقة قبل البيع. أنيس استطاع صياغة استراتيجية محتوى رائعة ركزت على إبراز جودة منتجاتنا وأصليتها مما انعكس مباشرة على تحسين مبيعات الصيدلية بشكل كبير وتزايد ولاء المرضى لعلامتنا."</span>
+                                <span class="lang-en">"Marketing health services requires massive credibility. Anis structured an incredible content strategy highlighting our authentic pharmaceutical catalog, resulting in substantial sales scaling and clinical trust building."</span>
+                            </p>
+                            <div class="client-profile">
+                                <div class="client-avatar-placeholder">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">
+                                        <span class="lang-ar">د. سحر الوصابي</span>
+                                        <span class="lang-en">Dr. Sahar Al-Wasabi</span>
+                                    </h4>
+                                    <span class="client-meta">
+                                        <span class="lang-ar">المدير التشغيلي، صيدلية اليمامة</span>
+                                        <span class="lang-en">COO, Al-Yamamah Pharmacy</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn btn-prev" id="carousel-prev" aria-label="Previous Testimonial">
+                            <i data-lucide="arrow-left"></i>
+                        </button>
+                        <button class="carousel-btn btn-next" id="carousel-next" aria-label="Next Testimonial">
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery Section removed per user request -->
+
+        <!-- Download CV Section -->
+        <section class="cv-section" id="cv">
+            <div class="cv-glow"></div>
+            <div class="section-container cv-banner glass-panel">
+                <div class="cv-content">
+                    <div class="cv-icon-wrapper">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <div class="cv-text">
+                        <h3>
+                            <span class="lang-ar">السيرة الذاتية المهنية</span>
+                            <span class="lang-en">Professional Curriculum Vitae</span>
+                        </h3>
+                        <p>
+                            <span class="lang-ar">يمكنك تحميل سيرتي الذاتية للاطلاع على التفاصيل الأكاديمية والخبرات والشهادات والمشاريع والخدمات الاستشارية بالتفصيل.</span>
+                            <span class="lang-en">Download my updated resume to view full education history, professional certifications, and complete scale records.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="cv-action-button">
+                    <a href="assets/Anis_Tubaishi_CV.pdf" download class="btn btn-primary btn-large">
+                        <i data-lucide="download-cloud"></i>
+                        <span class="lang-ar">تحميل السيرة الذاتية PDF</span>
+                        <span class="lang-en">Download CV PDF</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="glow-sphere glow-sphere-3"></div>
+            
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-gradient-green">
+                        <span class="lang-ar">لنصنع قصة النجاح القادمة</span>
+                        <span class="lang-en">Let's Build the Next Success Story</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-ar">إذا كنت تبحث عن شريك نمو حقيقي يساعدك على تحقيق نتائج قابلة للقياس وبناء علامة تجارية أقوى وأكثر تأثيراً، فلنتحدث.</span>
+                        <span class="lang-en">If you seek a strategic partner to engineer scalable operations, maximize ad budgets, and lock-in growth, let's talk.</span>
+                    </p>
+                </div>
+                
+                <div class="contact-grid">
+                    
+                    <!-- Direct Contact Channels -->
+                    <div class="contact-channels">
+                        
+                        <!-- WhatsApp card -->
+                        <a href="https://wa.me/967777177884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D9%86%D9%8A%D8%B3%D8%8C%20%D9%84%D9%82%D8%AF%20%D8%B2%D8%B1%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%20%D9%88%D8%A3%D8%B1%D9%8a%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%84%D9%86%D9%85%D9%88%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8a" target="_blank" class="contact-card glass-panel" data-tilt>
+                            <div class="card-icon whatsapp-icon">
+                                <i data-lucide="message-square"></i>
+                            </div>
+                            <div class="card-text">
+                                <h4>
+                                    <span class="lang-ar">الدردشة الفورية عبر واتساب</span>
+                                    <span class="lang-en">Instant Chat on WhatsApp</span>
+                                </h4>
+                                <span class="card-value">+967777177884</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="card-arrow"></i>
+                        </a>
+
+                        <!-- Email card -->
+                        <a href="mailto:info@anistubaishi.com" class="contact-card glass-panel" data-tilt>
+                            <div class="card-icon email-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="card-text">
+                                <h4>
+                                    <span class="lang-ar">أرسل بريداً إلكترونياً</span>
+                                    <span class="lang-en">Send an Email</span>
+                                </h4>
+                                <span class="card-value">info@anistubaishi.com</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="card-arrow"></i>
+                        </a>
+
+                        <!-- Call calendar card -->
+                        <a href="https://wa.me/967777177884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D9%86%D9%8A%D8%B3%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9" target="_blank" class="contact-card glass-panel" data-tilt>
+                            <div class="card-icon calendar-icon">
+                                <i data-lucide="calendar"></i>
+                            </div>
+                            <div class="card-text">
+                                <h4>
+                                    <span class="lang-ar">حجز موعد استشارة</span>
+                                    <span class="lang-en">Schedule Strategy Meeting</span>
+                                </h4>
+                                <span class="card-value">Book Live Audio/Video Call</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="card-arrow"></i>
+                        </a>
+
+                    </div>
+                    
+                    <!-- Contact Form (Bilingual Placeholders) -->
+                    <div class="contact-form-container glass-panel">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">
+                                        <span class="lang-ar">الاسم الكريم</span><span class="lang-en">Full Name</span>
+                                    </label>
+                                    <input type="text" id="form-name" required placeholder="أدخل اسمك الكريم / Enter your name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">
+                                        <span class="lang-ar">البريد الإلكتروني</span><span class="lang-en">Email Address</span>
+                                    </label>
+                                    <input type="email" id="form-email" required placeholder="name@company.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-company">
+                                    <span class="lang-ar">الشركة أو رابط المتجر</span><span class="lang-en">Company / Store Link</span>
+                                </label>
+                                <input type="text" id="form-company" placeholder="www.yourstore.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">
+                                    <span class="lang-ar">تفاصيل المشروع أو الاستفسار</span><span class="lang-en">Project Details / Message</span>
+                                </label>
+                                <textarea id="form-message" rows="5" required placeholder="أكتب تفاصيل مشروعك أو التحديات التسويقية التي تواجهها... / Write about your scaling goals or challenges..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="btn-submit">
+                                <i data-lucide="send"></i>
+                                <span class="lang-ar">أرسل الرسالة الآن</span>
+                                <span class="lang-en">Send Message Now</span>
+                            </button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">AT</a>
+                <p class="footer-bio">
+                    <span class="lang-ar">مختص تسويق، استراتيجيات نمو، ومستشار ذكاء اصطناعي للأعمال. أبني أنظمة نمو تسويقية ذكية تحقق نتائج مبيعات حقيقية لعملائي.</span>
+                    <span class="lang-en">Marketing strategist, scaling expert, and AI enterprise advisor. Engineering growth engines that maximize customer value index.</span>
+                </p>
+                
+                <div class="social-links">
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="https://tiktok.com/" target="_blank" aria-label="TikTok"><i data-lucide="music-2"></i></a>
+                    <a href="mailto:info@anistubaishi.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-nav">
+                <h4>
+                    <span class="lang-ar">روابط سريعة</span><span class="lang-en">Navigation</span>
+                </h4>
+                <div class="footer-links-grid">
+                    <a href="#about"><span class="lang-ar">من أنا</span><span class="lang-en">About</span></a>
+                    <a href="#expertise"><span class="lang-ar">الخبرات</span><span class="lang-en">Expertise</span></a>
+                    <a href="#services"><span class="lang-ar">الخدمات</span><span class="lang-en">Services</span></a>
+                    <a href="#projects"><span class="lang-ar">المشاريع المميزة</span><span class="lang-en">Featured Projects</span></a>
+                    <a href="#success"><span class="lang-ar">قصص النجاح</span><span class="lang-en">Success Stories</span></a>
+                    <a href="#testimonials"><span class="lang-ar">آراء العملاء</span><span class="lang-en">Testimonials</span></a>
+                </div>
+            </div>
+            
+            <div class="footer-contact-info">
+                <h4>
+                    <span class="lang-ar">معلومات التواصل</span><span class="lang-en">Contact Info</span>
+                </h4>
+                <p><i data-lucide="message-square"></i> WhatsApp: +967777177884</p>
+                <p><i data-lucide="mail"></i> Email: info@anistubaishi.com</p>
+                <p><i data-lucide="map-pin"></i> Region: Yemen / Saudi Arabia</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="section-container bottom-flex">
+                <p>&copy; 2026 ANIS TUBAISHI. All Rights Reserved.</p>
+                <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+                    <span class="lang-ar">العودة للأعلى</span><span class="lang-en">Back to Top</span>
+                    <i data-lucide="chevron-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal removed -->
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
